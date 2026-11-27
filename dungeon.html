@@ -1,0 +1,60 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pocket Quest RPG Offline</title>
+<style>body{margin:0;padding:4px;background:#111;color:#eee;font-family:sans-serif;font-size:12px;}
+a{color:#4ef;text-decoration:none;font-weight:bold;}
+.scr{width:224px;background:#1c222b;border:1px solid #3a4659;padding:6px;margin-bottom:140px;}
+.hdr{background:#0d47a1;color:#fff;padding:4px 6px;font-weight:bold;margin:-6px -6px 6px -6px;}
+.btn{display:inline-block;background:#263238;border:1px solid #546e7a;padding:3px 6px;margin:2px;color:#80deea;}
+.win{background:#1b5e20;color:#fff;padding:4px;margin:4px 0;font-weight:bold;}
+.lose{background:#b71c1c;color:#fff;padding:4px;margin:4px 0;font-weight:bold;}
+.draw{background:#e65100;color:#fff;padding:4px;margin:4px 0;font-weight:bold;}
+.mut{color:#90a4ae;font-size:11px;}
+table{border-collapse:collapse;}</style>
+</head><body>
+<a name="top" id="top"></a>
+<div class="scr"><div class="hdr">POCKET QUEST RPG</div><p>The Dragon <b>Pyroclast</b> stole the Crystal of Nokia! Enter the dungeon to reclaim it.</p><p class="mut">HP: 10/10 | Weapon: Rusty Dagger</p><p><a class="btn" href="#gate">ENTER DUNGEON &gt;</a></p></div>
+<a name="gate" id="gate"></a>
+<div class="scr"><div class="hdr">THE IRON GATE</div><p>Two corridors stretch ahead. Left smells of smoke; right glows with blue runes.</p><p><a class="btn" href="#goblin">Go Left (Smoky Hall)</a></p><p><a class="btn" href="#shrine">Go Right (Rune Shrine)</a></p></div>
+<a name="shrine" id="shrine"></a>
+<div class="scr"><div class="hdr">THE RUNE SHRINE</div><p>A stone statue asks: <i>"I have keys but no locks, space but no room. What am I?"</i></p><p><a class="btn" href="#shrine_win">A Keyboard</a></p><p><a class="btn" href="#shrine_fail">A Treasure Chest</a></p><p><a class="btn" href="#gate">Back to Gate</a></p></div>
+<a name="shrine_fail" id="shrine_fail"></a>
+<div class="scr"><div class="hdr">WRONG ANSWER!</div><div class="lose">Zap! A rune shocks you (-3 HP).</div><p>HP: 7/10. The statue remains silent.</p><p><a class="btn" href="#shrine">Try Again</a></p><p><a class="btn" href="#goblin">Go to Smoky Hall</a></p></div>
+<a name="shrine_win" id="shrine_win"></a>
+<div class="scr"><div class="hdr">BLESSING GRANTED!</div><div class="win">You found the FROST BLADE (+5 ATK) &amp; 1 Potion!</div><p>The statue reveals a secret passage straight to the Dragon's Lair, or you can clear the Smoky Hall first.</p><p><a class="btn" href="#boss_sword">Enter Dragon Lair (with Frost Blade)</a></p><p><a class="btn" href="#goblin_sword">Check Smoky Hall first</a></p></div>
+<a name="goblin" id="goblin"></a>
+<div class="scr"><div class="hdr">SMOKY HALL - AMBUSH!</div><p>A Cave Goblin leaps out! (HP: 6)</p><p class="mut">Your HP: 10 | Weapon: Rusty Dagger</p><p><a class="btn" href="#goblin_hit">Slash with Dagger</a></p><p><a class="btn" href="#goblin_dodge">Dodge &amp; Counter</a></p><p><a class="btn" href="#gate">Flee to Gate</a></p></div>
+<a name="goblin_hit" id="goblin_hit"></a>
+<div class="scr"><div class="hdr">BATTLE: GOBLIN</div><p>You strike for 3 dmg, but the Goblin clubs you for 4 dmg!</p><p class="mut">Your HP: 6 | Goblin HP: 3</p><p><a class="btn" href="#goblin_win_weak">Finish it off!</a></p><p><a class="btn" href="#gate">Retreat!</a></p></div>
+<a name="goblin_dodge" id="goblin_dodge"></a>
+<div class="scr"><div class="hdr">BATTLE: GOBLIN</div><div class="win">Perfect parry! You counter for 6 dmg!</div><p>The Goblin drops a <b>Health Potion</b> and flees!</p><p><a class="btn" href="#armory">Explore behind the camp</a></p></div>
+<a name="goblin_win_weak" id="goblin_win_weak"></a>
+<div class="scr"><div class="hdr">GOBLIN DEFEATED!</div><p>You win, bruised (HP: 6/10). Ahead lies the Dragon's Lair.</p><p><a class="btn" href="#boss_dagger">Face Dragon (Dagger only)</a></p><p><a class="btn" href="#shrine">Go back to Rune Shrine</a></p></div>
+<a name="goblin_sword" id="goblin_sword"></a>
+<div class="scr"><div class="hdr">SMOKY HALL</div><div class="win">Your Frost Blade freezes the Goblin in one hit!</div><p>You loot a <b>Dragon Shield</b> from its stash!</p><p><a class="btn" href="#boss_full">March to Dragon Lair (Full Gear!)</a></p></div>
+<a name="armory" id="armory"></a>
+<div class="scr"><div class="hdr">OLD ARMORY</div><p>You find a <b>Steel Spear</b> and a shortcut to the Dragon's Lair!</p><p><a class="btn" href="#boss_spear">Enter Dragon Lair (Spear + Potion)</a></p></div>
+<a name="boss_dagger" id="boss_dagger"></a>
+<div class="scr"><div class="hdr">DRAGON LAIR (DANGER!)</div><p><b>PYROCLAST</b> roars! Your Rusty Dagger barely scratches its scales.</p><div class="lose">Fire breath engulfs you! You need a better weapon!</div><p><a class="btn" href="#top">Try Again</a></p></div>
+<a name="boss_spear" id="boss_spear"></a>
+<div class="scr"><div class="hdr">BOSS: PYROCLAST</div><p>Pyroclast inhales deeply to breathe fire! (Boss HP: 15)</p><p class="mut">Your HP: 10 | Gear: Steel Spear, Potion</p><p><a class="btn" href="#boss_spear_p2">Dive behind pillar &amp; throw Spear</a></p><p><a class="btn" href="#boss_burn">Charge straight ahead!</a></p></div>
+<a name="boss_burn" id="boss_burn"></a>
+<div class="scr"><div class="hdr">SCORCHED!</div><div class="lose">Direct hit from dragon fire! You fall in battle.</div><p><a class="btn" href="#top">Restart Quest</a></p></div>
+<a name="boss_spear_p2" id="boss_spear_p2"></a>
+<div class="scr"><div class="hdr">BOSS: PHASE 2</div><p>Your spear pierces its wing (Boss HP: 6), but tail swipe hits you (HP: 4)!</p><p><a class="btn" href="#boss_spear_win">Drink Potion &amp; Final Strike!</a></p><p><a class="btn" href="#boss_burn">Attack without healing</a></p></div>
+<a name="boss_spear_win" id="boss_spear_win"></a>
+<div class="scr"><div class="hdr">VICTORY! (HERO ENDING)</div><div class="win">PYROCLAST DEFEATED!</div><p>You heal up and shatter the Dragon's crown. The Crystal of Nokia is safe!</p><p class="mut">Ending 1 of 2: The Spear Hero</p><p><a class="btn" href="#top">Play Again</a></p></div>
+<a name="boss_sword" id="boss_sword"></a>
+<div class="scr"><div class="hdr">BOSS: PYROCLAST</div><p>The <b>Frost Blade</b> glows bright blue! Pyroclast hisses at the cold.</p><p class="mut">Your HP: 10 | Boss HP: 15</p><p><a class="btn" href="#boss_sword_p2">Unleash Frost Slash!</a></p><p><a class="btn" href="#boss_burn">Wait and defend</a></p></div>
+<a name="boss_sword_p2" id="boss_sword_p2"></a>
+<div class="scr"><div class="hdr">BOSS: FROZEN!</div><p>Super effective! 10 damage! Pyroclast lunges desperately!</p><p><a class="btn" href="#boss_sword_win">Finish with Ice Thrust!</a></p></div>
+<a name="boss_sword_win" id="boss_sword_win"></a>
+<div class="scr"><div class="hdr">VICTORY! (FROST ENDING)</div><div class="win">PYROCLAST FROZEN SOLID!</div><p>With the Frost Blade, you reclaim the Crystal of Nokia!</p><p class="mut">Ending 2 of 3: Frost Knight (Hint: Can you find the Shield too?)</p><p><a class="btn" href="#top">Play Again</a></p></div>
+<a name="boss_full" id="boss_full"></a>
+<div class="scr"><div class="hdr">BOSS: PYROCLAST</div><p>Armed with <b>Frost Blade + Dragon Shield</b>, you stride into the flames!</p><p>Pyroclast blasts fire, but your Dragon Shield reflects it right back!</p><p><a class="btn" href="#boss_true_win">Deliver the Legendary Finisher!</a></p></div>
+<a name="boss_true_win" id="boss_true_win"></a>
+<div class="scr"><div class="hdr">TRUE VICTORY! (LEGEND)</div><div class="win">LEGENDARY MASTER OF NOKIA!</div><p>Pyroclast bows and returns the Crystal plus a pile of ancient gold. Flawless run!</p><p class="mut">Ending 3 of 3: True Legend (100% Clear!)</p><p><a class="btn" href="#top">Play Again</a></p></div>
+
+</body></html>
